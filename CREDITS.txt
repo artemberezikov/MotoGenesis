@@ -1,0 +1,21 @@
+MOTO: GENESIS - third-party audio used in the engine sound (blended and reworked)
+
+- "Lextek XP13C Exhaust Sound - Kawasaki ZX-6R 2014" by Lextek, via Wikimedia Commons,
+  licensed CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).
+  https://commons.wikimedia.org/wiki/File:Lextek_XP13C_Exhaust_Sound-_Kawasaki_ZX-6R_2014.ogg
+- "sports_motorbike_motor_engine_r6" by bodhistone, Freesound #855305, CC0 (credited with thanks).
+  https://freesound.org/people/bodhistone/sounds/855305/
+
+Ambience (city background, looped and levelled):
+- "Ambience_Berlin_Rooftop.wav" by danner, Freesound #426894, CC0 (credited with thanks).
+  https://freesound.org/people/danner/sounds/426894/
+- "Downtown LA, Little Tokyo, late night semi distant traffic.wav" by janbezouska, Freesound #330427, CC0.
+  https://freesound.org/people/janbezouska/sounds/330427/
+- Thunder: S_Rain_Thunder_WuxiaScrub, CC0, OpenGameArt.
+- Police siren: "MISC_Police_Siren_Wailer_Static_001.wav" by conleec, Freesound #159753, CC0 (looped).
+  https://freesound.org/people/conleec/sounds/159753/
+
+Fonts (menu and HUD, /Game/UI/Fonts; source files in SourceArt/Fonts) - SIL Open Font License 1.1, Google Fonts:
+- Tektur (SemiBold, Black) by Adam Jagosz.
+- Onest (Regular, SemiBold).
+- JetBrains Mono (Medium, Bold) by JetBrains.
